@@ -1,0 +1,24 @@
+# Build output (projects are configured to emit here)
+/bin/
+/lib/
+/obj/
+/x64/
+/Win32/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.ipch
+
+# Build / tool logs
+*.log
+*.tlog
